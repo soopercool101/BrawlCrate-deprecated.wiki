@@ -1,4 +1,4 @@
-Difficulty is indicated on a scale of 1 `*` to 5 `*****`. Entries labelled with 6 `******` are essentially pipe dreams at this point in time.
+Assumed difficulty is indicated on a scale of 1 `*` to 5 `*****`. Entries labelled with 6 `******` are essentially pipe dreams at this point in time.
 
 * ARChives
   * Grey out any resources that have duplicates earlier in the ARChive and therefore will not be loaded in game `***`
