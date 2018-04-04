@@ -1,0 +1,27 @@
+Difficulty is indicated on a scale of 1 `*` to 5 `*****`. Entries labelled with 6 `******` are essentially pipe dreams at this point in time.
+
+* ARChives
+  * Grey out any resources that have duplicates earlier in the ARChive and therefore will not be loaded in game `***`
+* CHR0 Animations
+  * Add frame skip for previews `*****`
+  * Fix issues with 0.77 animations occasionally having odd behavior in game `****`
+  * Crop animations `***`
+* MDL0
+  * Improve Model Optimizer `******`
+* SceneData
+  * Add model preview with edit functionality for SceneData `*****`
+  * Add dummy character model to the model previewer to preview character lighting `****`
+* Stage Effects
+  * Allow movement of GFX transmitters from the model previewer `*****`
+* Stage Parameters
+  * Preview and Edit shadow angle directly from the model previewer (Should be after dummy character model addition) `*****`
+  * Add optional save option to ensure PM camera is used `***`
+  * Add preview wind to model editor (Should be after dummy character model addition `******`
+* STDT
+  * Create new STDT `**`
+  * Add/Remove entries from STDT `***`
+  * Rename to Stage Trap Data Table (to match Stage Parameter update) `*`
+  * Add support for labelling of STDT entries (Possibly use an extra MSBIN to load entrylist?) `****`
+* Other
+  * Allow creation of internal MSBIN metadata to ensure the base stage and any relevant information regarding this are maintained in the stage `****`
+  * Integrate with Stage Annotation Project and allow automatic adding of up-to-date annotations when a stage is opened `******`
