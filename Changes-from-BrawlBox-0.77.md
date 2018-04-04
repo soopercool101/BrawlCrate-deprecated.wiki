@@ -1,4 +1,6 @@
 ### StageBox v0.1 Beta
+* Archives
+  * Resources originally saved with LZ77 will be saved as ExtendedLZ77 when the stage is saved
 * Collision Editor
   * Fixed collision node not saving when deleting collision objects or linking/unlinking bones
   * Added Perspective and Orthographic camera buttons to the collision editor
