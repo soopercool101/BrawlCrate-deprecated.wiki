@@ -2,6 +2,7 @@ Assumed difficulty is indicated on a scale of 1 `*` to 5 `*****`. Entries labell
 
 * ARChives
   * Grey out any resources that have duplicates earlier in the ARChive and therefore will not be loaded in game `***`
+  * Grey out resources that would not be loaded by the base stage `*****`
 * CHR0 Animations
   * Add frame skip for previews `*****`
   * Fix issues with 0.77 animations occasionally having odd behavior in game `****`
