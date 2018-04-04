@@ -17,6 +17,8 @@ Assumed difficulty is indicated on a scale of 1 `*` to 5 `*****`. Entries labell
   * Preview and Edit shadow angle directly from the model previewer (Should be after dummy character model addition) `*****`
   * Add optional save option to ensure PM camera is used `***`
   * Add preview wind to model editor (Should be after dummy character model addition `******`
+  * Add camera and pause camera editor to the model previewer `***`
+  * Add camera and pause camera preview to the model previewer `*****`
 * STDT
   * Create new STDT `**`
   * Add/Remove entries from STDT `***`
