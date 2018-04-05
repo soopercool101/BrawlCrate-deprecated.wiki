@@ -11,6 +11,8 @@ Assumed difficulty is indicated on a scale of 1 `*` to 5 `*****`. Entries labell
   * Improve Model Optimizer `******`
 * MiscData
   * Allow Hex Editor editing of unrecognized MiscData `***`
+* Model Previewer
+  * Backport improvements to when previews are updated from 0.78 `**`
 * SceneData
   * Add model preview with edit functionality for SceneData `*****`
   * Add dummy character model to the model previewer to preview character lighting `****`
@@ -25,7 +27,7 @@ Assumed difficulty is indicated on a scale of 1 `*` to 5 `*****`. Entries labell
   * Add camera and pause camera preview to the model previewer `*****`
 * SCLA
   * Import SCLA `*`
-  * Edit Collision Type properties directly from the Collision Editor
+  * Edit Collision Type properties directly from the Collision Editor `*****`
 * STDT
   * Create new STDT `**`
   * Add/Remove entries from STDT `***`
