@@ -22,6 +22,8 @@ Assumed difficulty is indicated on a scale of 1 `*` to 5 `*****`. Entries labell
   * Add preview wind to model editor (Should be after dummy character model addition) `******`
   * Add camera and pause camera editor to the model previewer `***`
   * Add camera and pause camera preview to the model previewer `*****`
+* SCLA
+  * Import SCLA `*`
 * STDT
   * Create new STDT `**`
   * Add/Remove entries from STDT `***`
