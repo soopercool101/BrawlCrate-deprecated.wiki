@@ -16,6 +16,7 @@ Assumed difficulty is indicated on a scale of 1 `*` to 5 `*****`. Entries labell
 * SceneData
   * Add model preview with edit functionality for SceneData `*****`
   * Add dummy character model to the model previewer to preview character lighting `****`
+  * Edit which lights are active in collision editor
 * Stage Effects
   * Allow movement of GFX transmitters from the model previewer `*****`
 * Stage Parameters
