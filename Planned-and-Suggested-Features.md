@@ -17,6 +17,7 @@ Assumed difficulty is indicated on a scale of 1 `*` to 5 `*****`. Entries labell
 * Stage Effects
   * Allow movement of GFX transmitters from the model previewer `*****`
 * Stage Parameters
+  * Import STPM `*`
   * Preview and Edit shadow angle directly from the model previewer (Should be after dummy character model addition) `*****`
   * Add optional save option to ensure PM camera is used `***`
   * Add preview wind to model editor (Should be after dummy character model addition) `******`
