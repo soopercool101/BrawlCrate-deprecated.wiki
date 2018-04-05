@@ -9,6 +9,7 @@ Assumed difficulty is indicated on a scale of 1 `*` to 5 `*****`. Entries labell
   * Crop animations `***`
 * MDL0
   * Improve Model Optimizer `******`
+  * Split off and export objects as seperate mdl0 `*****`
 * MiscData
   * Allow Hex Editor editing of unrecognized MiscData `***`
 * Model Previewer
