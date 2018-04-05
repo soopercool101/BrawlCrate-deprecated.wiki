@@ -25,6 +25,7 @@ Assumed difficulty is indicated on a scale of 1 `*` to 5 `*****`. Entries labell
   * Add camera and pause camera preview to the model previewer `*****`
 * SCLA
   * Import SCLA `*`
+  * Edit Collision Type properties directly from the Collision Editor
 * STDT
   * Create new STDT `**`
   * Add/Remove entries from STDT `***`
