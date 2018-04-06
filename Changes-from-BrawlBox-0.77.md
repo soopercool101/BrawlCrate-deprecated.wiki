@@ -7,7 +7,7 @@
   * Fixed collision node not saving when deleting collision objects or linking/unlinking bones
   * Added Perspective and Orthographic camera buttons to the collision editor
   * Renamed collision materials to better describe what they do
-  * Add support for collision types 1E and 1F, which were not recognized by BrawlBox
+  * Add support for collision types 0x1E and 0x1F, which were not recognized by BrawlBox
 * File Manager
   * Uses extensions when importing and exporting Stage Parameters (.stpm), SCLA files (.scla), and STDT files (.stdt)
   * Only will open files used for Brawl Stages by default
