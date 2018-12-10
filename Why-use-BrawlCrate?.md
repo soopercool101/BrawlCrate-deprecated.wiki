@@ -35,7 +35,7 @@ Why use BrawlCrate? Depends on your use case! Here are some of the advantages of
 
 # UI
 - Adds ability to automatically regenerate stock icon PAT0's
-- CSSRoster.dat or CSS.bex from BrawlEx can now be directly edited (with drag-and-drop functionality)
+- CSSRoster.dat or CSS.bex from BrawlEx or PMEX can now be directly edited (with drag-and-drop functionality)
 
 # Single Player
 - Adds improved Classic Mode parsing, with control over more variables
