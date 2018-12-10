@@ -1,0 +1,43 @@
+Why use BrawlCrate? Depends on your use case! Here are some of the advantages of the program relative to BrawlBox:
+
+# General
+- Improved animation previewer that is more game-accurate relative to BrawlBox versions post-v0.71
+- Improved texture rendering system that will detect missing or incorrectly named textures more accurately
+- Restored direct Boneflag editing from older versions of BrawlBox
+- More features for texture imports
+- Files no longer become Write-locked when opened
+- Faster update cycle, quicker updater, and settings save between updates
+- Improved collada import and export
+
+# Characters
+- Automatic generation of metal materials has been improved
+- Adds automatic generation of Spy costumes
+- BrawlEx config files can now be edited directly from the program
+- PCS files now use proper compression when saved as PAC files
+
+# Stages
+- Automatically uses improved compression algorithm for stages when available
+- Adds duplicate functionality to various file types
+- Adds internal documentation for STDTs and Stage Modules
+- Adds ability to edit SCLA, or Stage Collision Attribute files
+- Greatly improves collision editor, allowing for use of two extra collision types and multiple new flags
+- Greatly improves STDT editing, and adds support for editing of other stage table types
+- Better parsing of Stage Parameters
+
+# Modules
+- Modules can now be edited using 2 or 1 byte modes, as well as 4-byte modes
+- Adds ability to edit and save module annotations, allowing you to take notes on how to edit a module
+- Modules no longer get corrupted when saved in the program (and allows buffers to be manually edited)
+
+# Music/SFX
+- Uses improved BRSTM algorithms from the latest BrawlBox source
+- Adds ability to import/export sawnd files to/from a BRSAR
+
+# UI
+- Adds ability to automatically regenerate stock icon PAT0's
+- CSS.dat or CSS.bex from BrawlEx can now be directly edited (with drag-and-drop functionality)
+
+# Single Player
+- Adds improved Classic Mode parsing, with control over more variables
+- Adds improved SSE parsing, with more files able to be edited
+- Adds support for loading of text files for Character and Stage lists for custom builds
