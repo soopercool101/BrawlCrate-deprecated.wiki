@@ -25,7 +25,7 @@ Why use BrawlCrate? Depends on your use case! Here are some of the advantages of
 - Better parsing of Stage Parameters
 
 # Modules
-- Modules can now be edited using 2 or 1 byte modes, as well as 4-byte modes
+- Modules can now be edited using 2 or 1 byte modes, as well as the default 4-byte mode
 - Adds ability to edit and save module annotations, allowing you to take notes on how to edit a module
 - Modules no longer get corrupted when saved in the program (and allows buffers to be manually edited)
 
