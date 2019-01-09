@@ -14,6 +14,7 @@ Why use BrawlCrate? Depends on your use case! Here are some of the advantages of
 - Adds automatic generation of Spy costumes
 - BrawlEx config files can now be edited directly from the program
 - PCS files now use proper compression when saved as PAC files
+- Integrated support for DukeItOut's 50 Costume Code
 
 # Stages
 - Automatically uses improved compression algorithm for stages when available
