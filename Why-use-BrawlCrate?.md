@@ -15,6 +15,7 @@ Why use BrawlCrate? Depends on your use case! Here are some of the advantages of
 - BrawlEx config files can now be edited directly from the program
 - PCS files now use proper compression when saved as PAC files
 - Integrated support for DukeItOut's 50 Costume Code
+- Allows for usage of a text file list of characters so you don't have to keep track of them
 
 # Stages
 - Automatically uses improved compression algorithm for stages when available
@@ -24,6 +25,7 @@ Why use BrawlCrate? Depends on your use case! Here are some of the advantages of
 - Greatly improves collision editor, allowing for use of two extra collision types and multiple new flags
 - Greatly improves STDT editing, and adds support for editing of other stage table types
 - Better parsing of Stage Parameters
+- Allows for usage of a text file list of stages so you don't have to keep track of them for your build
 
 # Modules
 - Modules can now be edited using 2 or 1 byte modes, as well as the default 4-byte mode
