@@ -34,12 +34,12 @@ Why use BrawlCrate? Depends on your use case! Here are some of the advantages of
 
 # Music/SFX
 - Uses improved BRSTM algorithms from the latest BrawlBox source
-- Adds ability to import/export sawnd files to/from a BRSAR
+- Adds ability to [import](https://media.discordapp.net/attachments/198825765612027904/518857677816725505/unknown-4.png)/[export](https://gfycat.com/HandsomeTautDwarfmongoose) sawnd files to/from a BRSAR
 
 # UI
 - Adds ability to automatically regenerate stock icon PAT0's
 - CSSRoster.dat or CSS.bex from BrawlEx or PMEX can now be directly edited (with drag-and-drop functionality)
-- Integrated Color Smash support
+- [Integrated Color Smash Support](https://gfycat.com/SmugEsteemedCapybara)
 
 # Single Player
 - Adds improved Classic Mode parsing, with control over more variables
