@@ -8,9 +8,10 @@ Why use BrawlCrate? Depends on your use case! Here are some of the advantages of
 - Files no longer become Write-locked when opened
 - Faster update cycle, quicker updater, and settings save between updates
 - Improved collada import and export
+- Calculate uncompressed size of different files in real-time, allowing easy tracking of filesize limits
 
 # Characters
-- Automatic generation of metal materials has been improved
+- Automatic generation of metal materials has been improved and expanded
 - Adds automatic generation of Spy costumes
 - BrawlEx config files can now be edited directly from the program
 - PCS files now use proper compression when saved as PAC files
