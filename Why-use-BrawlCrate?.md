@@ -12,6 +12,7 @@ Why use BrawlCrate? Depends on your use case! Here are some of the advantages of
 
 # Characters
 - Automatic generation of metal materials has been improved and expanded
+- Metal materials can be toggled and previewed in the model previewer
 - Adds automatic generation of Spy costumes
 - BrawlEx config files can now be edited directly from the program
 - PCS files now use proper compression when saved as PAC files
